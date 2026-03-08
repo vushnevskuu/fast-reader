@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "Speed Reader AI",
+  "version": "1.1.0",
+  "description": "RSVP speed reading: read selected text or articles one word at a time.",
+  "permissions": ["storage", "scripting", "activeTab", "contextMenus"],
+  "host_permissions": ["https://api.groq.com/*"],
+  "options_ui": { "page": "options.html" },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    { "resources": ["readerOverlay.css"], "matches": ["<all_urls>"] }
+  ],
+  "commands": {
+    "start-reader": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+R",
+        "mac": "Command+Shift+R"
+      },
+      "description": "Start speed reader with selection"
+    },
+    "faster": {
+      "suggested_key": {
+        "default": "Ctrl+Up",
+        "mac": "Command+Up"
+      },
+      "description": "Increase reading speed"
+    },
+    "slower": {
+      "suggested_key": {
+        "default": "Ctrl+Down",
+        "mac": "Command+Down"
+      },
+      "description": "Decrease reading speed"
+    }
+  }
+}

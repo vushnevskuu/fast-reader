@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Speed Reader AI — Settings</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 480px; margin: 24px auto; padding: 0 16px; }
+    h1 { font-size: 18px; }
+    .row { margin-bottom: 16px; }
+    label { display: block; margin-bottom: 4px; font-weight: 500; }
+    input[type="text"], input[type="password"] { width: 100%; padding: 8px 12px; box-sizing: border-box; }
+    button { padding: 10px 16px; background: #111; color: #fff; border: none; border-radius: 6px; cursor: pointer; }
+    button:hover { background: #333; }
+    .hint { font-size: 12px; color: #666; margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Speed Reader AI — Settings</h1>
+  <div class="row">
+    <label for="groqKey">Groq API Key</label>
+    <input type="password" id="groqKey" placeholder="gsk_...">
+    <p class="hint">Optional. Get free key at console.groq.com. Used for AI compression.</p>
+  </div>
+  <button id="save">Save</button>
+  <script src="options.js"></script>
+</body>
+</html>
